@@ -1,0 +1,6 @@
+{
+  "name": "Offline Note App",
+  "description": "An offline-capable note app with text, images, drawings, folders, and tags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
